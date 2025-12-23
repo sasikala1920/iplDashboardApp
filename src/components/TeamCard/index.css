@@ -1,0 +1,37 @@
+/* Write your CSS here */
+.team-card-item {
+  list-style: none;
+}
+
+.team-card-link {
+  text-decoration: none;
+}
+
+.team-card {
+  background-color: rgba(255,255,255,0.12);
+  border: 2px solid rgba(255,255,255,0.6);
+  padding: 18px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  color: #ffffff;
+  transition: transform 0.2s;
+}
+
+.team-card:hover {
+  transform: translateY(-4px);
+}
+
+.team-image {
+  width: 60px;
+  height: 60px;
+  object-fit: contain;
+}
+
+.team-name {
+  font-size: 18px;
+  margin: 0;
+  color: #ffffff;
+  font-family: 'Bree Serif', serif;
+}

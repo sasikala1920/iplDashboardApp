@@ -1,0 +1,46 @@
+/* Write your CSS here */
+.latest-match-container {
+  background: rgba(255,255,255,0.04);
+  padding: 18px;
+  border-radius: 8px;
+  width: 100%;
+  max-width: 1000px;
+  color: #ffffff;
+  margin-bottom: 20px;
+}
+
+.latest-left {
+  display: inline-block;
+  vertical-align: top;
+}
+
+.competing-team {
+  font-size: 20px;
+  font-weight: bold;
+  margin: 0 0 6px;
+}
+
+.match-date,
+.match-venue,
+.match-result {
+  margin: 2px 0;
+}
+
+.latest-right {
+  float: right;
+}
+
+.competing-logo {
+  width: 120px;
+  height: auto;
+}
+
+.sep {
+  margin: 12px 0;
+  border: 0.5px solid rgba(255,255,255,0.2);
+}
+
+.match-info p {
+  margin: 4px 0;
+  color: #d1d5db;
+}
